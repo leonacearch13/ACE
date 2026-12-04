@@ -312,5 +312,18 @@ if(serviceDrop&&serviceTrigger){
  loadPublic();
 })();
 </script>
+<script>
+// ======================================
+// 1. SUPABASE CONFIGURATION
+// ======================================
+ const SUPABASE_URL = "https://odourxpawwnismculxob.supabase.co";
 
+const SUPABASE_KEY = "sb_publishable_GShLdwqiFq-";
+
+const BUCKET = "article-images";
+
+const sb = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
 </body></html>
